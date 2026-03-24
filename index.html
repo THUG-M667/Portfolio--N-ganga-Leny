@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Développeur</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Mon Portfolio</h2>
+            <ul class="menu">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <div class="hero-text">
+                <h1>Développeur Web</h1>
+                <h3>Étudiant en Licence 1 Informatique</h3>
+                <p>Passionné par le développement web. Je crée mes premiers projets avec HTML et CSS.</p>
+                <a href="#projects" class="btn">Voir mes projets</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/WhatsApp Image 2026-03-21 at 14.02.58.jpeg" alt="Photo de profil">
+            </div>
+        </section>
+        <section id="about">
+            <h2>À propos de moi</h2>
+            <p>Je suis étudiant en informatique et je souhaite devenir développeur web. Je réalise des projets pour apprendre les technologies du web.</p>
+            <div class="skills-bars">
+                <div class="skill">
+                    <span>HTML - 90%</span>
+                    <div class="progress">
+                        <div class="bar html"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>CSS - 80%</span>
+                    <div class="progress">
+                        <div class="bar css"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Flexbox - 70%</span>
+                    <div class="progress">
+                        <div class="bar flex"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Architecture des ordinateurs - 60%</span>
+                    <div class="progress">
+                        <div class="bar archi"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Système d'exploitation - 50%</span>
+                    <div class="progress">
+                        <div class="bar os"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Concepts généraux des réseaux - 40%</span>
+                    <div class="progress">
+                        <div class="bar reseaux"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="parcours">
+            <h2>Mon Parcours</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>2026</h3>
+                    <p>Licence 1 Informatique en cours</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2025</h3>
+                    <p>Entrée à l'université</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2024</h3>
+                    <p>Baccalauréat obtenu</p>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>Mes Projets</h2>
+            <div class="projects-grid">
+                <article class="card">
+                    <img src="images/projet1.png" alt="Capture du projet 1">
+                    <h3>Page HTML</h3>
+                    <p>Première page web réalisée en HTML et CSS.</p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                    <a href=" https://thug-m667.github.io/premi-re-page/">Voir projet</a>
+                </article>
+                <article class="card">
+                    <img src="images/projet2.png" alt="Capture du projet 2">
+                    <h3>Profil utilisateur</h3>
+                    <p>Page profil réalisée avec Flexbox.</p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                    <a href=" https://thug-m667.github.io/06-cours/">Voir projet</a>
+                </article>
+                <article class="card">
+                    <img src="images/projet3.gif" alt="Capture du projet 3">
+                    <h3>Site Multimédia</h3>
+                    <p>Intégration d'éléments audio et vidéo.</p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Audio</li>
+                    </ul>
+                    <a href="https://thug-m667.github.io/stade-/">Voir projet</a>
+                </article>
+                <article class="card">
+                    <img src="images/projet4.gif" alt="Capture du projet 4">
+                    <h3>Tableau</h3>
+                    <p>Création de tableau .</p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Tableau</li>
+                    </ul>
+                    <a href="https://thug-m667.github.io/formulaires/">Voir projet</a>
+                </article>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form>
+                <label for="name">Nom</label>
+                <input type="text" id="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+                <label for="subject">Sujet</label>
+                <select id="subject">
+                    <option>Question</option>
+                    <option>Collaboration</option>
+                    <option>Autre</option>
+                </select>
+                <label for="message">Message</label>
+                <textarea id="message" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <p>Développeur Web en herbe, passionné par l'informatique.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#parcours">Parcours</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-moi</h3>
+                <a href="https://github.com/thug-m667" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 N'GANGA Leny Morgan. Tous droits réservés.</p>
+            <a href="#hero">Retour en haut</a>
+        </div>
+    </footer>
+</body>
+</html>
